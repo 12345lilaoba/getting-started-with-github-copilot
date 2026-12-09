@@ -148,3 +148,6 @@ footer {
 .participants-list { list-style: none; padding: 0; }
 .participant-item { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; }
 .delete-participant { background: none; border: none; cursor: pointer; }
+
+.participant { display: flex; justify-content: space-between; }
+.participants { margin-top: 12px; }
